@@ -21,6 +21,7 @@ The "Completed" execute will run after the return values are ready to be used. *
 
 ![image](https://github.com/Theuntextured/AsynConveyorPlugin/assets/69459631/9ddd5e1a-074d-448d-aea5-3d8ff9e8579f)
 
+Mostly for internal use. Is used within other nodes. Returns the node index.
 
 ## Insert Item
 
@@ -34,7 +35,6 @@ Insert a specified item into the conveyor system.
 * Force Closest: disabling it will return the first item found, while enabling it will return the closest one. Set to false for better performance, but to true for more precision.
 * Return Value: Was the item successfully added? Can return false if no node was added or if the spot is currently occupied.
 
-Mostly for internal use. Is used within other nodes. Returns the node index.
 
 ## Get Item At Location
 
