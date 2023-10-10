@@ -3,3 +3,5 @@
 "Async Conveyor Plugin" is a plugin for Unreal Engine made in C++. The tool is available in the Unreal Engine Marketplace for purchase.
 
 This page is about how you can implement the plugin into your project.
+
+![Icon128](https://github.com/Theuntextured/AsynConveyorPlugin/assets/69459631/504e66b3-a844-4561-85ce-760dadbaab8e)
