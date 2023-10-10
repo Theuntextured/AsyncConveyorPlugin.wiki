@@ -44,8 +44,12 @@ Mostly for internal use. Is used within other nodes. Returns the node index.
 
 ## Get Save Data
 
+![image](https://github.com/Theuntextured/AsynConveyorPlugin/assets/69459631/c16dd5c4-7613-4b17-b889-76f99eae6eaf)
+
 Returns an array of item save data which can be stored in a SaveGame object.
 
 ## Load Item Data
+
+![image](https://github.com/Theuntextured/AsynConveyorPlugin/assets/69459631/a0621a7f-ae96-42c4-823a-90b2a04f2d63)
 
 Loads in Items from an array of item save data structures.
