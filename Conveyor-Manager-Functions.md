@@ -1,5 +1,3 @@
-# Conveyor Manager Functions
-
 ![image](https://github.com/Theuntextured/AsynConveyorPlugin/assets/69459631/6ab57039-eca0-4e88-9d79-cceb7604a92f)
 
 ## Async vs non-async
