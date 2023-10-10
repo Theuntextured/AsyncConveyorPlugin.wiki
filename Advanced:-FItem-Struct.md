@@ -45,3 +45,5 @@ public:
 ```
 
 Make sure to use the correct property specifiers or it will not compile.
+
+After doing this, simply rebuild from source and you will now see the changes in editor.
