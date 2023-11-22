@@ -1,3 +1,10 @@
+# v1.2.0
+
+* Fixed AsyncGetItemAtLocation transform output always being a zero Transform
+* Improved mergers, making them round-robin where possible
+* Improved stability
+* Minor bug fixes
+
 # v1.1.0
 
 * Fixed bug where splitters would jam the system if one output was full.
