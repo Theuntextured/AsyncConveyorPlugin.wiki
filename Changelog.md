@@ -1,3 +1,7 @@
+# v1.3.0
+
+* Added the ability to make connections between nodes follow a spline. (Items move along a spline)
+
 # v1.2.0
 
 * Fixed AsyncGetItemAtLocation transform output always being a zero Transform
