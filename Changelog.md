@@ -1,7 +1,7 @@
 # v1.3.0
 
 * Added the ability to make connections between nodes follow a spline causing items move along a spline. ([Documentation](https://github.com/Theuntextured/AsyncConveyorPlugin/wiki/3.-Conveyor-Component#splines-from-version-v130))
-* Added a VectorTolerance float property to the Conveyor Manager.
+* Added a [VectorTolerance](https://github.com/Theuntextured/AsyncConveyorPlugin/wiki/1.-First-Steps#variables) float property to the Conveyor Manager.
 
 # v1.2.0
 
