@@ -1,6 +1,7 @@
 # v1.3.0
 
 * Added the ability to make connections between nodes follow a spline. (Items move along a spline)
+* Added a VectorTolerance float property to the Conveyor Manager.
 
 # v1.2.0
 
