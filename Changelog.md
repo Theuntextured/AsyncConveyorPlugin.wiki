@@ -1,3 +1,8 @@
+# v1.3.1
+
+* Added control over whether the rotation of the items follow the direction of motion or if it is constant.
+* Added new Showcase
+
 # v1.3.0
 
 * Added the ability to make connections between nodes follow a spline causing items move along a spline. ([Documentation](https://github.com/Theuntextured/AsyncConveyorPlugin/wiki/3.-Conveyor-Component#splines-from-version-v130))
