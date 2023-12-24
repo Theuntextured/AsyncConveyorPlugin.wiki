@@ -1,3 +1,7 @@
+# v1.3.2
+
+* Made Conveyor component's properties expose on spawn, making it possible to add it via blueprint. This will make it possible to have conveyors with custom shapes which are defined during runtime. Similar to how Satisfactory's conveyors work.
+
 # v1.3.1
 
 * Added control over whether the rotation of the items follow the direction of motion or if it is constant.
