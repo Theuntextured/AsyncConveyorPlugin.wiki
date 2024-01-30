@@ -1,7 +1,7 @@
 # v1.3.3
 
 * Fixed a crash when connecting non-thread safe functions to "On Finished" on async nodes.
-* Added the ability to make material overrides for items. This affects the GetItemMesh function.
+* Added the ability to make material overrides for items. This affects the [GetItemMesh](https://github.com/Theuntextured/AsyncConveyorPlugin/wiki/1.-First-Steps#get-item-mesh) function.
 
 # v1.3.2
 
