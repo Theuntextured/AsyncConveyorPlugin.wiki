@@ -1,3 +1,8 @@
+# v1.3.3
+
+* Fixed a crash when connecting non-thread safe functions to "On Finished" on async nodes.
+* Added the ability to make material overrides for items. This affects the GetItemMesh function.
+
 # v1.3.2
 
 * Made Conveyor component's properties expose on spawn, making it possible to add it via blueprint. This will make it possible to have conveyors with custom shapes which are defined during runtime. Similar to how Satisfactory's conveyors work.
