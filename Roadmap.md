@@ -1,4 +1,4 @@
-I currently have plans to expand and improve the system as much as I can. These plans are stated below in order of importance)
+I currently have plans to expand and improve the system as much as I can. These plans are stated below in order of importance
 
 # The Roadmap
 
