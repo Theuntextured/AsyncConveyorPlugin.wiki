@@ -1,3 +1,10 @@
+# v1.3.4
+
+* Performance improvement by disabling conveyor item meshes affecting distance field lighting.
+* Added basic support for profiling with Unreal Insights. (Disabled by default)
+* Renamed FItem to FConveyorItem.
+* Minor tweaks to code
+
 # v1.3.3
 
 * Fixed a crash when connecting non-thread safe functions to "On Finished" on async nodes.
