@@ -16,4 +16,4 @@ Niagara particles are much faster to move around, update, add and remove, so if 
 
 ## Material based movement
 
-Rather than having to update the Hierarchical Instanced Static Mesh, why not use materials to fake the movement?
+Rather than having to update the Hierarchical Instanced Static Mesh, why not use materials to fake the movement? This obviously does not apply if the Niagara method is proven to be effective.
