@@ -1,9 +1,14 @@
+# v1.3.5
+
+* Crash fix when calling async tasks.
+* Added option to use Instanced Static Meshes rather than Hierarchical Instanced Static Meshes.
+
 # v1.3.4
 
 * Performance improvement by disabling conveyor item meshes affecting distance field lighting.
 * Added basic support for profiling with Unreal Insights. (Disabled by default)
 * Renamed FItem to FConveyorItem.
-* Minor tweaks to code
+* Minor tweaks to code.
 
 # v1.3.3
 
