@@ -30,4 +30,4 @@ public:
 };
 ```
 
-Then just compile from IDE and you're done! You can access this struct from the FItem struct using ExtractItemAtLocation or GetItemAtLocation. (Or using the (Make Item node)
+Then just compile from IDE and you're done! You can access this struct from the FItem struct using ExtractItemAtLocation or GetItemAtLocation. (Or using the "Make Item" node)
