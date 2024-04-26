@@ -1,3 +1,19 @@
+# v2.0.0 (Coming soon)
+
+* Rewritten most of the plugin.
+* Improved compatibility with Unreal Insights.
+* Added STATGROUP_Conveyors to profile in-editor.
+* Completely reworked the way items' movement is rendered. Now using material world position offset.
+* Changed LOD calculations.
+* Added distance and frustum culling optimizations.
+* Changed where custom item data is stored.
+* Changed colors in debug mode.
+* Added debug strings to debug mode.
+* Drastically decreased the impact on fps of the plugin.
+* GetItemMesh function has been renamed to GetItemVisualInfo
+* Updated demo project
+* Improved stability
+
 # v1.3.5
 
 * Crash fix when calling async tasks.
