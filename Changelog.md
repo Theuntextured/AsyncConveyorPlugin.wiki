@@ -1,4 +1,4 @@
-# v2.0.0 (Coming soon)
+# v2.0.0
 
 * Rewritten most of the plugin.
 * Improved compatibility with Unreal Insights.
@@ -10,9 +10,10 @@
 * Changed colors in debug mode.
 * Added debug strings to debug mode.
 * Drastically decreased the impact on fps of the plugin.
-* GetItemMesh function has been renamed to GetItemVisualInfo
-* Updated demo project
-* Improved stability
+* GetItemMesh function has been renamed to GetItemVisualInfo.
+* Updated demo project.
+* Improved stability.
+* Unreal Engine 5.1 and 5.2 are now unsupported.
 
 # v1.3.5
 
