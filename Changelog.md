@@ -1,14 +1,15 @@
 # v2.1.0
 
-* Update rate of items is hugely improved (tested on a Ryzen 7 5800X with 60 000 items, update rate went from approximately 50ms in v2.0 to 10ms in v2.1)
+* Update rate of items is hugely improved. (tested on a Ryzen 7 5800X with 60 000 items, update rate went from approximately 50ms in v2.0 to 10ms in v2.1)
 * Async Tasks (Item extraction, insertion and queries) are now multithreaded, meaning that they will use `ParallelFor` rather than `AsyncTask`, allowing for multiple threads to work on them.
 * Item processing is now also multithreaded.
-* Loading items can now be done in game thread using a Boolean parameter
+* Loading items can now be done in game thread using a Boolean parameter.
 * Fixed bug with items occasionally snapping back when merging.
 * Item spacing is now capped to the `connection length - 0.1` to avoid the above bug and other performance issues.
 * Setting speed and spacing of conveyors no longer have the chance to cause data races and therefore a crash.
 * Fixed missing includes in shipping build.
 * Extracting items and `GetItemAtLocation` now requires a desired conveyor component. (Inserting is unaffected, but using this parameter is still strongly advised)
+* Added more Stat Groups to better represent what is going on.
 
 # v2.0.0
 
