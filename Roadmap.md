@@ -2,7 +2,7 @@ I currently have plans to expand and improve the system as much as I can. These 
 
 # The Roadmap
 
-## General code optimizations
+## General code optimizations (Improved to the desired level in v2.1)
 
 While the code runs decently due to it being run off the game thread, having a very large number of items, can cause visual lag on the items on conveyors. This can be improved and I am always trying to find ways of optimizing the code, even in the smallest ways.
 
