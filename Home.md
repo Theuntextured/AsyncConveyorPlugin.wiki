@@ -4,7 +4,7 @@
 
 This page is about how you can implement the plugin into your project.
 
-Note, due to an issue with Engine version 5.4, version 2.1 is currently unavailable for UE5.4. It will be out as soon as possible.
+Note, due to an issue with Engine version 5.4, version 2.1 is currently unavailable for UE5.4. It will be out as soon as possible. I have sent a bug report to Epic, since the change needs to be on their part. Hopefully the change will ship with UE 5.4.2.
 
 [Download the Demo Project](https://github.com/Theuntextured/AsyncConveyorPlugin/releases/tag/v1.2.0)
 
