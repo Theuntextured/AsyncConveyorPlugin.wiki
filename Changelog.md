@@ -1,3 +1,9 @@
+# v2.1.1
+
+* Fixed for UE 5.4.
+* Minor changes to the code.
+* Added a `SetItemCullDistance` function to the manager.
+
 # v2.1.0
 
 * Update rate of items is hugely improved. (tested on a Ryzen 7 5800X with 60 000 items, update rate went from approximately 50ms in v2.0 to 10ms in v2.1)
