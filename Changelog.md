@@ -1,3 +1,7 @@
+# v2.1.2 & v2.1.3
+
+* Bug fixes, including disabling Nanite on conveyor items.
+
 # v2.1.1
 
 * Fixed for UE 5.4.
