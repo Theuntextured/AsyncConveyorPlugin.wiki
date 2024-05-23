@@ -1,3 +1,8 @@
+# v2.1.4
+
+* Fixed a visual glitch in 5.4
+* Added the `debug.Conveyor` CVar. More info [here](https://github.com/Theuntextured/AsyncConveyorPlugin/wiki/1.-First-Steps#variables).
+
 # v2.1.2 & v2.1.3
 
 * Bug fixes, including disabling Nanite on conveyor items.
