@@ -1,6 +1,11 @@
+# v2.1.5
+
+* Fixed visual bug introduced in v2.1.4.
+* Changed color of the debug text from blue to magenta.
+
 # v2.1.4
 
-* Fixed a visual glitch in 5.4
+* Fixed a visual glitch in 5.4.
 * Added the `debug.Conveyor` CVar. More info [here](https://github.com/Theuntextured/AsyncConveyorPlugin/wiki/1.-First-Steps#variables).
 
 # v2.1.2 & v2.1.3
