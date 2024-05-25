@@ -1,3 +1,7 @@
+# v2.1.6
+
+* Fixed bug where items would not render after being loaded until a new item of its type would be inserted.
+
 # v2.1.5
 
 * Fixed visual bug introduced in v2.1.4.
