@@ -1,6 +1,6 @@
 # v2.1.7
 
-* Added a `Use New Splitters` bool to the manager. This will avoid items from slowing down when approaching splitters, but it will also make items overlap inside splitters. It is recommended to turn this on if your splitters are covered up (Like they are in Satisfactory) and off if they are visible (Like in Factorio or Minecraft's Immersive Engineering mod)
+* Added a `Use New Splitters` bool to the manager. This will avoid items from slowing down when approaching splitters, but it will also make items overlap inside splitters. It is recommended to turn this on if your splitters are covered up (Like they are in Satisfactory) and off if they are visible (Like in Factorio or Minecraft's Immersive Engineering mod).
 
 # v2.1.6
 
