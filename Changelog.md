@@ -1,3 +1,7 @@
+# v2.2.1
+
+* Added the ability to lock the rotation of items on specific conveyors.
+
 # v2.2.0
 
 * Added the ability for components to automatically insert items (conditionally) when there is space on the conveyor.
