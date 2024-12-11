@@ -1,3 +1,7 @@
+# v2.2.2
+
+* Fixed a crash when removing auto-extracting/auto-inserting conveyors.
+
 # v2.2.1
 
 * Added the ability to lock the rotation of items on specific conveyors.
