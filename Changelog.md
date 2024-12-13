@@ -1,3 +1,9 @@
+# v2.2.3
+
+* Further stability improvements
+* Slight memory improvement for items
+* Fixed a crash that was caused by the previous fix (v2.2.2)
+
 # v2.2.2
 
 * Fixed a crash when removing auto-extracting/auto-inserting conveyors.
